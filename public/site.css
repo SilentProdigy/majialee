@@ -1,0 +1,14 @@
+/* The desktop design is kept in the original page markup. */
+.form-status { flex: 1 0 100%; margin: 0; font: 14px/1.5 Inter, system-ui, sans-serif; color: #1E2244; overflow-wrap: anywhere; }
+.form-status[data-error="true"] { color: #9b2626; }
+.form-status[hidden] { display: none; }
+button:disabled { opacity: .65; cursor: wait !important; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #3446B8; outline-offset: 3px; }
+@media(max-width: 760px) {
+  header nav { align-items:center; gap: 12px 16px !important; }
+  h1 { font-size: clamp(34px, 8vw, 52px) !important; }
+  img { max-width:100%; }
+  input, textarea { box-sizing:border-box; min-width:0; max-width:100%; }
+  form#join { padding: 24px !important; }
+  .sub-panel { box-sizing:border-box; padding:24px !important; }
+}
